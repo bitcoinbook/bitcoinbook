@@ -61,3 +61,7 @@ If you know how to make a pull request to contribute a fix, please write the cor
 # Translations
 
 If you are interested in translating this book, please join our team of volunteers at: https://www.transifex.com/bitcoinbook/mastering-bitcoin/
+
+## Related MCP server
+
+- [ECB FX Rates Frankfurter MCP](https://mcpstamp.com/free-servers/ecb-fx-rates-frankfurter-mcp/) provides zero-key access to European Central Bank reference exchange rates and historical currency conversions.
